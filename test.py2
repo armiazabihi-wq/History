@@ -1,0 +1,12 @@
+hero_health = 10
+troll_health = 10
+while hero_health > 0 and troll_health > 0:
+    print("Hjälten har", hero_health, "hälsa.")
+    print("Trollet har", troll_health, "hälsa.")
+    choice = input("Vill du attackera eller fly? ")
+    if choice == "attackera":
+        troll_health = troll_health - 3
+        print("Du träffar och sårar trollet!")
+    else:
+        print("Du flyr från striden!")
+        break
